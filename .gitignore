@@ -1,0 +1,36 @@
+# virtualenvs
+.venv/
+venv/
+env/
+ENV/
+
+# python
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+.eggs/
+build/
+dist/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# viewer output — snapshots, CSV grids, recorded streams, raw byte dumps
+captures/
+*.png
+!docs/*.png
+*.csv
+*.npz
+*.npy
+*.bin
+*.log
+
+# editors / OS
+.vscode/
+.idea/
+*.swp
+*~
+Thumbs.db
+desktop.ini
+.DS_Store
